@@ -39,7 +39,7 @@
 
 \newcommand{\cvName}{Ali Ibrahim}
 \newcommand{\cvRole}{Senior Full-stack software engineer}
-\newcommand{\cvPhotoPath}{photo.jpg}
+\newcommand{\cvPhotoPath}{cv_photo.png}
 \newcommand{\cvEmail}{ali103575@gmail.com}
 \newcommand{\cvWebsite}{https://ali-ibrahim137.github.io/about/}
 \newcommand{\cvLinkedIn}{https://www.linkedin.com/in/ali-ibrahim-2ba22a15b/}
@@ -250,7 +250,14 @@
 \cvSection{About me}
 \hspace*{0.58cm}%
 \begin{minipage}{\dimexpr\textwidth-0.72cm\relax}
-  Software engineer with over 5 years of experience developing web applications and AI-driven solutions. My work spans designing scalable microservices, building data ingestion pipelines, and developing retrieval-augmented generation (RAG) systems using large language models (LLMs). I have practical experience using technologies such as React, Spring Boot, and LangChain to build intelligent knowledge retrieval solutions.
+  Software engineer with over five years of experience developing
+  enterprise applications, distributed microservices, and AI-powered
+  knowledge retrieval systems. Experienced in modernizing legacy
+  applications, building large-scale data ingestion pipelines,
+  and improving software reliability and developer productivity.
+  Strong background in algorithms and problem-solving through
+  competitive programming, complemented by experience in technical
+  leadership, mentoring, and client handovers.
 \end{minipage}
 
 \cvSection{Work experience}
@@ -264,21 +271,58 @@
   \vspace{0.18cm}
 
   \textbf{Storage and Sync Team}\\
-  The team was responsible for maintaining media types and patient information for a medical application. My key responsibilities included:
+  The team developed and maintained services for media storage,
+  synchronization, and patient data management within a medical
+  software ecosystem.
   \begin{itemize}[leftmargin=0.9cm,itemsep=0pt,topsep=0.04cm]
-    \item Evaluated and compared end-to-end testing frameworks (Patrol, Playwright, and Flutter testing tools) to select and implement the most suitable E2E testing solution for a Flutter application.
-    \item Refined, implemented, and maintained a microservices-based codebase using Go.
+    \item Evaluated alternative E2E testing frameworks and
+      introduced a Playwright-based solution, reducing test
+      execution time from 15 minutes to 3-5 minutes
+      ($\sim$70\% reduction) and accelerating developer
+      feedback cycles.
+    \item Developed and maintained Go-based microservices
+      supporting media storage and patient data management.
   \end{itemize}
 
   \vspace{0.12cm}
   \textbf{CTS Knowledge Search Team}\\
-  The project focused on AI-assisted knowledge retrieval for engineering documentation and troubleshooting workflows. We worked with large collections of technical manuals, engineering drawings, support cases, spreadsheets, and internal documentation. My responsibilities included:
+  The project focused on AI-assisted knowledge retrieval for
+  engineering documentation and troubleshooting workflows.
+  We worked with large collections of technical manuals, engineering
+  drawings, support cases, spreadsheets, and internal documentation.
   \begin{itemize}[leftmargin=0.9cm,itemsep=0pt,topsep=0.04cm]
-    \item Processed and normalized data from heterogeneous sources, including documents, spreadsheets, technical drawings, and metadata.
-    \item Designed ingestion pipelines to index and structure data for efficient retrieval.
-    \item Worked with large language models (LLMs) and retrieval-augmented generation (RAG) approaches to improve knowledge discovery and question answering over internal datasets.
-    \item Maintained the application by contributing to both the LangChain backend and the React frontend.
-    \item Mentored and supported a new team member during his onboarding process.
+    \item Developed data processing and normalization pipelines
+      for heterogeneous engineering data sources, including
+      ~13,000 maintenance manuals, approximately 50,000 engineering
+      drawings across multiple product lines, and technical
+      support emails.
+    \item Designed and extended automated ingestion pipelines,
+      incorporating document chunking, metadata enrichment,
+      and vector embeddings to enable semantic retrieval
+      through OpenSearch.
+    \item Developed and enhanced an LLM-powered RAG system
+      for engineering knowledge retrieval, reducing document
+      search time from several hours to approximately 15 minutes,
+      based on end-user feedback.
+    \item Developed and maintained full-stack features across
+      a Python/LangChain backend and a React frontend.
+    \item Addressed gaps in automated test coverage by introducing
+      backend unit tests, Playwright-based UI tests, and retrieval
+      tests, enabling earlier detection of API regressions and
+      retrieval quality issues.
+    \item Mentored a new engineer throughout a six-month
+      onboarding period, providing technical guidance and
+      supporting his integration across two different teams
+      while transitioning to a new team myself.
+    \item Served as acting team lead for six weeks, coordinating
+      sprint activities, facilitating technical discussions,
+      managing stakeholder communication, and ensuring
+      continuity of project delivery.
+    \item Led the technical handover to the client as
+      the last remaining engineer from the original team,
+      preparing technical documentation and conducting
+      knowledge transfer sessions to support the client's
+      transition to independent ownership of the application.
   \end{itemize}
   \vspace{0.12cm}
 
@@ -286,8 +330,23 @@
   In this team, we were building an e-commerce system for a leading European company in consumer goods and retail. As a member of the Product Data Team, I was responsible for importing data from external source systems, processing it through a pipeline, aggregating it, and delivering it via a REST API to consumers, using a microservices-based architecture. My key responsibilities included:
   \begin{itemize}[leftmargin=0.9cm,itemsep=0pt,topsep=0.04cm]
     \item Migrated multiple features from a monolithic Java application to a microservices-based codebase using Kotlin and Spring Boot, including country-specific data for non-EU countries, while carefully handling critical information such as prices.
-    \item Managed and provisioned infrastructure with Terraform.
-    \item Served as the team's ``Bug Dispatcher,'' acting as the first point of contact for bug reports, resolving issues, or assigning them to the appropriate developer.
+    \item Migrated country-specific product data processing for
+      the Turkish market from a legacy Java monolith to
+      Kotlin/Spring Boot microservices, implementing a SOAP
+      integration for pricing and availability data and
+      decommissioning the corresponding legacy components.
+    \item Redesigned the data model for best- and worst-price
+      calculations, implementing a phased database migration
+      to validate the new model before transitioning production
+      workloads to it.
+    \item Maintained existing cloud infrastructure on GCP
+      using Terraform and Kubernetes.
+    \item Improved bug resolution turnaround through daily
+      triage of newly reported defects, resolving issues directly
+      or assigning them to the appropriate developers. Proactively
+      monitored Datadog dashboards on a weekly basis to identify
+      potential production issues, in addition to participating
+      in on-call rotations.
   \end{itemize}
 
   \vspace{1.5cm}
