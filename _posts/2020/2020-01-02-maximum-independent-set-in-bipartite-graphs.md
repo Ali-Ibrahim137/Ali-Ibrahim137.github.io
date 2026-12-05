@@ -3,7 +3,7 @@ layout: post
 title:  "Maximum Independent Set in Bipartite Graphs"
 date:   2020-01-02
 readTime: 15
-categories: competitive-programming
+categories: competitive-programming computer-science
 permalink: /maximum-independent-set-in-bipartite-graphs.html
 previewImage: /assets/img/previewImages/max-is.png
 image: /assets/img/previewImages/max-is.png
