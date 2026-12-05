@@ -26,6 +26,129 @@ body {
   min-width: 0;
 }
 
+.categories-page {
+  padding-top: 1.5rem;
+}
+
+.categories-intro {
+  margin-bottom: 2rem;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.categories-eyebrow {
+  margin-bottom: 0.5rem;
+  color: #496785;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.categories-intro h1 {
+  margin-bottom: 0.65rem;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.categories-intro > p:not(.categories-eyebrow) {
+  color: #555;
+  max-width: 34rem;
+}
+
+.categories-summary {
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categories-grid > li {
+  display: flex;
+  min-width: 0;
+}
+
+.category-card,
+.category-card:visited {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1.5rem;
+  border: 1px solid #dfe5ec;
+  border-radius: 12px;
+  background: #fff;
+  color: #252d38;
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.category-card:hover,
+.category-card:focus-visible {
+  border-color: #6a92bc;
+  box-shadow: 0 4px 16px rgba(37, 65, 95, 0.08);
+  color: #252d38;
+  text-decoration: none;
+}
+
+.category-card:focus-visible {
+  outline: 2px solid #2a7ae2;
+  outline-offset: 3px;
+}
+
+.category-card-count {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+  background: #eff4f9;
+  color: #496785;
+  font-size: 0.75rem;
+}
+
+.category-card h2 {
+  margin-bottom: 0.65rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.category-card p {
+  margin-bottom: 1.25rem;
+  color: #606874;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.category-card-action {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  color: #285d97;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .categories-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .category-card {
+    padding: 1.25rem;
+  }
+}
+
 .archive-sidebar {
   align-self: start;
   position: sticky;

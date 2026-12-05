@@ -1,0 +1,32 @@
+---
+layout: default
+title: Categories
+description: "Browse articles by topic, from computer science and software engineering to automation, career experiences, and weekly updates."
+permalink: /categories/
+---
+
+{%- assign category_pages = site.pages | where: "layout", "category" | sort_natural: "title" -%}
+{%- assign visible_posts = site.posts | where_exp: "post", "post.isVisible == true" -%}
+
+<section class="categories-page" aria-labelledby="categories-title">
+  <header class="categories-intro">
+    <p class="categories-eyebrow">Explore the blog</p>
+    <h1 id="categories-title">Browse by topic</h1>
+    <p>Find a tutorial, explore an idea, or catch up on life beyond the code.</p>
+    <span class="categories-summary">{{ category_pages | size }} categories · {{ visible_posts | size }} posts</span>
+  </header>
+
+  <ul class="categories-grid">
+    {%- for category_page in category_pages -%}
+      {%- assign category_posts = visible_posts | where_exp: "post", "post.categories contains category_page.category" -%}
+      <li>
+        <a class="category-card" href="{{ category_page.url | relative_url }}">
+          <span class="category-card-count">{{ category_posts | size }} post{% if category_posts.size != 1 %}s{% endif %}</span>
+          <h2>{{ category_page.title | escape }}</h2>
+          <p>{{ category_page.description | escape }}</p>
+          <span class="category-card-action">Explore topic <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+</section>
