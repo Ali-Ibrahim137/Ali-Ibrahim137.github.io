@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Finishing my application to the University of Siena, reflecting on another cold week, and staying committed to weekly updates until the end of the year"
 last_modified_at: 2026-12-20
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 51 of 2026 (December 14–20).

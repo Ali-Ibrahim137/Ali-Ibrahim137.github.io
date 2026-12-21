@@ -10,6 +10,7 @@ image: /assets/img/previewImages/stress-testing.jpeg
 description: "Find bugs in competitive programming solutions using random test generators, brute-force comparisons, and custom checkers for multiple valid answers."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 
 Stress testing finds counterexamples by comparing a solution against a brute-force implementation on randomly generated inputs. This C++ tutorial covers test generators, comparison scripts, and custom checkers for problems with multiple valid answers.

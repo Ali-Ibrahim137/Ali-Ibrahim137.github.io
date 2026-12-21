@@ -10,6 +10,7 @@ image: /assets/img/previewImages/human-robot.png
 description: "Random thoughts about the effect of AI and modern life on our humanity."
 last_modified_at: 2026-10-08
 isVisible: true
+isTechnical: false
 ---
 
 ## Motivation

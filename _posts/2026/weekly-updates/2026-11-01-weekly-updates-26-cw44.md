@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "A difficult week of health setbacks and distractions, starting Men Are from Mars, Women Are from Venus, and hoping for a better week ahead."
 last_modified_at: 2026-11-01
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 44 of 2026 (October 26–November 1).

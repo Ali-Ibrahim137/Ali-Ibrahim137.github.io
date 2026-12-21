@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "A week of making a plan for the new side project, kicking off the implementation, and more reading in Tiny Experiments"
 last_modified_at: 2026-10-18
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 42 of 2026 (October 12–18).

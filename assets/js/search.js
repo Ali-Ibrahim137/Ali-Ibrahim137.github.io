@@ -3,6 +3,8 @@ document.addEventListener('DOMContentLoaded', function() {
     const postsContainer = document.getElementById('posts-container');
     const paginationContainer = document.getElementById('pagination-container');
     const allPostsContainer = document.getElementById('all-posts-container');
+    const technicalCheckbox = document.getElementById('filter-technical');
+    const nonTechnicalCheckbox = document.getElementById('filter-non-technical');
 
     let allPosts = [];
     let filteredPosts = [];
@@ -13,7 +15,25 @@ document.addEventListener('DOMContentLoaded', function() {
     function initializePosts() {
         const postElements = allPostsContainer.querySelectorAll('.post-homepage-preview');
         allPosts = Array.from(postElements);
-        filteredPosts = [...allPosts];
+        applyFilters();
+    }
+
+    // Apply search term and technical / non-technical filters together
+    function applyFilters() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        const showTechnical = technicalCheckbox.checked;
+        const showNonTechnical = nonTechnicalCheckbox.checked;
+
+        filteredPosts = allPosts.filter(post => {
+            const isTechnical = post.dataset.technical === 'true';
+            if (isTechnical && !showTechnical) return false;
+            if (!isTechnical && !showNonTechnical) return false;
+            if (searchTerm === '') return true;
+            const title = post.querySelector('.post-homepage-title').textContent.toLowerCase();
+            return title.includes(searchTerm);
+        });
+
+        currentPage = 1;
         renderPosts();
         renderPagination();
     }
@@ -25,6 +45,17 @@ document.addEventListener('DOMContentLoaded', function() {
         const postsToShow = filteredPosts.slice(startIndex, endIndex);
 
         postsContainer.innerHTML = '';
+
+        if (filteredPosts.length === 0) {
+            const message = document.createElement('p');
+            message.className = 'no-posts-message';
+            message.textContent = (!technicalCheckbox.checked && !nonTechnicalCheckbox.checked)
+                ? 'There are no posts to show. Adjust the filters above.'
+                : 'There are no posts matching your search. Try a different title or adjust the filters.';
+            postsContainer.appendChild(message);
+            return;
+        }
+
         postsToShow.forEach(post => {
             postsContainer.appendChild(post.cloneNode(true));
         });
@@ -84,23 +115,10 @@ document.addEventListener('DOMContentLoaded', function() {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
-    // Search functionality
-    searchInput.addEventListener('input', function() {
-        const searchTerm = this.value.toLowerCase().trim();
-
-        if (searchTerm === '') {
-            filteredPosts = [...allPosts];
-        } else {
-            filteredPosts = allPosts.filter(post => {
-                const title = post.querySelector('.post-homepage-title').textContent.toLowerCase();
-                return title.includes(searchTerm);
-            });
-        }
-
-        currentPage = 1;
-        renderPosts();
-        renderPagination();
-    });
+    // Search and filter functionality
+    searchInput.addEventListener('input', applyFilters);
+    technicalCheckbox.addEventListener('change', applyFilters);
+    nonTechnicalCheckbox.addEventListener('change', applyFilters);
 
     // Initialize on page load
     initializePosts();

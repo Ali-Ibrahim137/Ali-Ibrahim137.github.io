@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "A week of building commitment, finishing Tiny Experiments, making progress on my PoC, and exploring Indie Hackers."
 last_modified_at: 2026-10-25
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 43 of 2026 (October 19–25).

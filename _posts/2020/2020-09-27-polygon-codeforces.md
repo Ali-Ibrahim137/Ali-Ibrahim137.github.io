@@ -10,6 +10,7 @@ image: /assets/img/previewImages/polygon-logo.webp
 description: "Create programming contest problems with Codeforces Polygon, including statements, test generators, validators, checkers, and testlib.h examples."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 Codeforces Polygon supports the full process of creating a programming contest problem. This tutorial walks through statements, generators, validators, checkers, and tests using a sample problem and testlib.h.
 

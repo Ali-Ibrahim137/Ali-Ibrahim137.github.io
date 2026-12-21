@@ -10,6 +10,7 @@ image: /assets/img/previewImages/n8n.png
 description: "Build an n8n automation workflow that fetches Codeforces submissions, calculates student progress metrics, and updates a Google Sheet."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 
 This n8n workflow tracks students' competitive programming progress by connecting the Codeforces API to Google Sheets. I walk through fetching submissions, calculating metrics, handling API errors, and updating the sheet.

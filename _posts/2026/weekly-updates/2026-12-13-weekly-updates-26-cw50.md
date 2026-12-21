@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Submitting my first master's application to the University of L'Aquila, preparing for the University of Siena, and catching up with a friend who moved to Germany"
 last_modified_at: 2026-12-13
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 50 of 2026 (December 7–13).

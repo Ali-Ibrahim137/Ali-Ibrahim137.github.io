@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Preparing master's applications, researching universities, and nearly finishing Men Are from Mars, Women Are from Venus, with plans to spend more time on my app next week."
 last_modified_at: 2026-11-08
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 45 of 2026 (November 2–8).

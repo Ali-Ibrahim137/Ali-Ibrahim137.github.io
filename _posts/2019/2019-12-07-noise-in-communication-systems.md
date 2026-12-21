@@ -10,6 +10,7 @@ image: /assets/img/previewImages/noise.png
 description: "Understand thermal noise, Gaussian noise, white noise, and signal-to-noise ratio, and how they affect digital communication systems."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 
 Noise in communication systems limits transmission rates and makes signals harder to decode. This article explains thermal noise, Gaussian and white noise models, and signal-to-noise ratio (SNR).

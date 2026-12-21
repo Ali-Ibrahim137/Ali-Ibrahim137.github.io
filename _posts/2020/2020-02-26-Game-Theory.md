@@ -10,6 +10,7 @@ image: /assets/img/previewImages/game-theory.png
 description: "Learn combinatorial game theory for competitive programming, including winning positions, Nim, nim-sums, and the Sprague-Grundy theorem."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 
 Combinatorial game theory helps determine whether a player can force a win. This tutorial introduces winning and losing positions, Nim, and the Sprague-Grundy theorem through competitive programming examples.

@@ -5,6 +5,7 @@ description: "Articles by Ali Ibrahim on software engineering, competitive progr
 ---
 
 {%- assign visible_posts = site.posts | where_exp: "post", "post.isVisible == true" -%}
+{%- assign default_posts = visible_posts | where_exp: "post", "post.isTechnical == true" -%}
 {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
 {%- assign posts_per_page = site.paginate | default: 5 -%}
 
@@ -15,10 +16,21 @@ description: "Articles by Ali Ibrahim on software engineering, competitive progr
         <input type="text" id="search-input" placeholder="Search posts by title..." class="search-input">
       </div>
 
+      <div class="post-type-filter" role="group" aria-label="Filter posts by type">
+        <label class="post-type-option">
+          <input type="checkbox" id="filter-technical" checked>
+          Show Technical posts
+        </label>
+        <label class="post-type-option">
+          <input type="checkbox" id="filter-non-technical">
+          Show Non Technical posts
+        </label>
+      </div>
+
       <!-- Hidden container with all posts -->
       <div id="all-posts-container" style="display: none;">
         {%- for post in visible_posts -%}
-          <div class="post-homepage-preview" data-title="{{ post.title | downcase }}">
+          <div class="post-homepage-preview" data-title="{{ post.title | downcase }}" data-technical="{% if post.isTechnical == true %}true{% else %}false{% endif %}">
             <h3 class="post-homepage-title">
               <a class="post-homepage-link" href="{{ post.url | relative_url }}">
                 {{ post.title | escape }}
@@ -46,7 +58,7 @@ description: "Articles by Ali Ibrahim on software engineering, competitive progr
 
             <div class="post-homepage-content">
               <div class="post-homepage-image">
-                <img src="{{ post.previewImage | relative_url }}" alt="{{ post.title | escape }}" />
+                <img loading="lazy" src="{{ post.previewImage | relative_url }}" alt="{{ post.title | escape }}" />
               </div>
               <div class="post-homepage-excerpt">
                 {{ post.excerpt }}
@@ -61,7 +73,7 @@ description: "Articles by Ali Ibrahim on software engineering, competitive progr
 
       <!-- Visible posts container -->
       <div id="posts-container" data-posts-per-page="{{ posts_per_page }}">
-        {%- for post in visible_posts limit: posts_per_page -%}
+        {%- for post in default_posts limit: posts_per_page -%}
           <div class="post-homepage-preview" data-title="{{ post.title | downcase }}">
             <div class="post-homepage-date">
               <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>

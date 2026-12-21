@@ -1096,6 +1096,34 @@ body {
   color: #999;
 }
 
+.post-type-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: -1rem 0 2rem;
+}
+
+.post-type-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.no-posts-message {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #666;
+  border: 2px dashed #e0e0e0;
+  border-radius: 6px;
+}
+
+.post-type-option input {
+  accent-color: #3366cc;
+  cursor: pointer;
+}
+
 /* Category styles */
 .post-categories {
   display: flex;

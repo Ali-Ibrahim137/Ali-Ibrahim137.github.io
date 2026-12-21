@@ -10,6 +10,7 @@ image: /assets/img/previewImages/max-is.png
 description: "Find a maximum independent set in a bipartite graph using maximum matching and minimum vertex cover, with explanations and C++ implementations."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 This tutorial connects maximum independent sets, minimum vertex covers, and maximum matching in bipartite graphs. It explains the ideas and implements matching with max flow and augmenting paths in C++.
 

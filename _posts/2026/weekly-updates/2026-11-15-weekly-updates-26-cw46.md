@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Gathering recommendation and reference letters for master's applications, finishing Men Are from Mars, Women Are from Venus, and planning next week's reading."
 last_modified_at: 2026-11-15
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 46 of 2026 (November 9–15).

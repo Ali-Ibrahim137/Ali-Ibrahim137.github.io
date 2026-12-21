@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Another week of preparing my documents for my master's application and starting to read The SaaS Playbook"
 last_modified_at: 2026-12-06
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 49 of 2026 (November 30–December 6).

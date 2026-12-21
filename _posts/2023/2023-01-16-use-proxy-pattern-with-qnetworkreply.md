@@ -10,6 +10,7 @@ image: /assets/img/previewImages/Qt-logo.webp
 description: "Use the proxy design pattern with Qt QNetworkReply to process downloaded data, comparing signals-and-slots and an APIReply wrapper approach."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 The proxy pattern can separate network replies from the code that processes their data. This Qt tutorial compares a signals-and-slots approach with an APIReply wrapper around QNetworkReply.
 

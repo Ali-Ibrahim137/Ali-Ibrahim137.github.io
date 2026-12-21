@@ -10,6 +10,7 @@ image: /assets/img/previewImages/consulting.png
 description: "A software engineer's perspective on consulting careers: networking, varied projects, entry opportunities, ownership, and frequent client changes."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: false
 ---
 
 Working at a software consulting company can offer varied projects and a broad professional network, alongside challenges with ownership and changing clients. Here are the trade-offs I have experienced as a software engineer.

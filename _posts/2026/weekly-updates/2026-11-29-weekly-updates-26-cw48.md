@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Turning 31, sharing my goals before 35, visiting Hamburg's Christmas markets, cutting back on social media, and finishing my master's application draft."
 last_modified_at: 2026-11-29
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 48 of 2026 (November 23–29).

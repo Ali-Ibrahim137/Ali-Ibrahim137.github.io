@@ -10,6 +10,7 @@ image: /assets/img/previewImages/things-i-want-to-do-before-35.png
 description: "Eight personal goals I want to pursue before turning 35, from starting a family and a business to traveling and learning languages."
 last_modified_at: 2026-11-23
 isVisible: true
+isTechnical: false
 ---
 
 ## Motivation

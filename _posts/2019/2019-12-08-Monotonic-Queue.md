@@ -10,6 +10,7 @@ image: /assets/img/previewImages/monotonic-queue.png
 description: "Learn how a monotonic queue finds sliding window minimums efficiently, with C++ code and an application to two-dimensional submatrix minimums."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 A monotonic queue finds the minimum in each sliding window in linear time. This tutorial develops a C++ implementation and extends it to minimums in two-dimensional submatrices.
 

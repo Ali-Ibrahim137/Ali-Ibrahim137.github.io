@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "A week of brainstorming a new side project, reading Tiny Experiments, exploring Pompeii's history, and reflecting on creativity and experimentation."
 last_modified_at: 2026-10-11
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 41 of 2026 (October 5–11).

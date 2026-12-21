@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Reflecting on a difficult week of personal drama, limited progress, and the need to clear my head and regain focus."
 last_modified_at: 2026-11-22
 isVisible: true
+isTechnical: false
 ---
 
 This week's update covers calendar week 47 of 2026 (November 16–22).

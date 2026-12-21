@@ -10,6 +10,7 @@ image: /assets/img/previewImages/weekly-updates.png
 description: "Why I am starting weekly blog updates to share software projects, books, things I learn, and reflections on work and everyday life."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: false
 ---
 
 I am starting weekly updates to share what I learn, read, build, and ship. Alongside technical articles, these posts will include books, personal projects, and reflections on work and everyday life.

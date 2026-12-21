@@ -10,6 +10,7 @@ image: /assets/img/previewImages/autocomplete.png
 description: "Implement prefix-based autocomplete in C++ using tries and ternary search trees, with code examples and a discussion of time and space complexity."
 last_modified_at: 2026-10-02
 isVisible: true
+isTechnical: true
 ---
 
 Autocomplete relies on data structures that can find words by prefix efficiently. This article compares tries and ternary search trees and shows how to implement both approaches in C++.
